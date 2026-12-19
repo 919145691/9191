@@ -1,0 +1,1 @@
+WorkBuddy MCP write permission test. Verified 2026-12-19.
